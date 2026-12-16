@@ -1,0 +1,23 @@
+---
+title: "EGM setup guide"
+description: "Demo section of the EGM setup guide."
+---
+
+::: {.callout-warning}
+## Demo content
+Placeholder text to show the layout of this guide.
+:::
+
+An Evidence Gap Map [EGM]{.pill .pill-egm} draws on records that already exist in the DEP. This guide follows the order in which you build a map:
+
+1. Before you start
+2. Create the project
+3. Custom fields
+4. Map filters
+5. Map layout
+6. Populate records
+7. Publication details
+8. Preview, publish and rebuild
+9. Maintenance
+
+Each step becomes its own page in this folder when the final text is ready.

@@ -1,0 +1,17 @@
+---
+title: "02 Attribute lists"
+description: "Demo chapter stub."
+audience: "Workflow team and administrators"
+last_reviewed: 2026-12-16
+---
+
+{{< include /_shared/chapter_meta.qmd >}}
+
+::: {.callout-warning}
+## Demo content
+Stub chapter, to show that the chapter table and sidebar update by themselves when a page is added.
+:::
+
+## What this chapter covers
+
+Placeholder.

@@ -1,0 +1,48 @@
+---
+title: "01 Publishing records"
+description: "Demo chapter."
+audience: "Workflow team"
+last_reviewed: 2026-12-16
+---
+
+{{< include /_shared/chapter_meta.qmd >}}
+
+::: {.callout-warning}
+## Demo content
+This chapter shows the layout. Replace the steps with the real ones.
+:::
+
+## What this chapter covers
+
+How to publish records to the public DEP at the end of the monthly cycle. The workflow side of this task (who decides which studies are ready and when) is in the [workflow guide, task 6.01]({{< var workflow_guide_url >}}workflow/6_closing/6_01_publish.html).
+
+## Steps
+
+1. Open the {{< var panel >}} and go to the records list.
+2. Select the records to publish.
+3. Choose the publish action and confirm.
+
+![Placeholder screenshot. Step 1 marks the Publish button.](/media/images/placeholder_screenshot.png){fig-alt="Placeholder application window with a menu on the left and a Publish button highlighted in red on the main panel."}
+
+## Short walkthrough
+
+{{< video /media/clips/demo_loop.mp4 title="Demo clip" >}}
+
+## Where IE and SR differ
+
+::: {.panel-tabset}
+
+## IE
+
+Add any IE specific steps here.
+
+## SR
+
+Add any SR specific steps here.
+
+:::
+
+::: {.callout-tip}
+## Fast fix
+Put the most common problem and its quick solution here, for example what to do if a record will not publish.
+:::

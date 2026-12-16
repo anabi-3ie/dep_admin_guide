@@ -1,0 +1,54 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "*/*.qmd"
+    - "*/*/*.qmd"
+
+website:
+  title: "DEP Admin Panel Guide"
+  description: "Working title. Button level steps for the DEP admin panel."
+  site-url: "https://anabi-3ie.github.io/dep_admin_guide/"
+  repo-url: "https://github.com/anabi-3ie/dep_admin_guide"
+  repo-actions: [edit, issue]
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    background: primary
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Chapters"
+        href: chapters/index.qmd
+      - text: "EGM setup"
+        href: egm_setup/index.qmd
+    right:
+      - text: "Workflow guide"
+        href: "https://anabi-3ie.github.io/dep_workflow_docs/"
+  sidebar:
+    - id: admin
+      title: "Admin panel"
+      style: docked
+      collapse-level: 2
+      contents:
+        - text: "Home"
+          href: index.qmd
+        - section: "Chapters"
+          href: chapters/index.qmd
+          contents:
+            - auto: "chapters/*.qmd"
+        - section: "EGM setup guide"
+          href: egm_setup/index.qmd
+  page-footer:
+    left: "DEP Admin Panel Guide. Working draft."
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    lang: en-GB
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    link-external-newwindow: true

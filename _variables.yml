@@ -1,0 +1,5 @@
+# Shared values. Change a value here and every page that uses it updates.
+# Use in a page with: {{< var name >}}
+panel: "DEP admin panel"
+workflow_guide_url: "https://anabi-3ie.github.io/dep_workflow_docs/"
+admin_guide_url: "https://anabi-3ie.github.io/dep_admin_guide/"

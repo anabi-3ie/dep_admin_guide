@@ -1,0 +1,110 @@
+/*-- scss:defaults --*/
+// 3ie brand: dark blue #153A80, light blue #B4D2EE, IE red #C83737,
+// SR green #8FB132, EGM teal #008B8A. Arial as the typeface.
+$font-family-sans-serif: Arial, "Helvetica Neue", Helvetica, sans-serif;
+$primary: #153A80;
+$link-color: #153A80;
+$link-hover-color: #0c2556;
+$navbar-bg: #153A80;
+$navbar-fg: #ffffff;
+$navbar-hl: #B4D2EE;
+$body-color: #1b1b1b;
+$headings-color: #153A80;
+$font-size-root: 16px;
+
+/*-- scss:rules --*/
+.router-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem 0;
+}
+
+.router-card {
+  border: 1px solid #B4D2EE;
+  border-top: 4px solid #153A80;
+  border-radius: 6px;
+  padding: 0.9rem 1.2rem 1rem 1.2rem;
+  background: #ffffff;
+}
+
+.router-card h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.router-card p {
+  margin-bottom: 0.6rem;
+}
+
+.router-card a {
+  font-weight: bold;
+}
+
+.launchpad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 2rem 0;
+}
+
+.launchpad a {
+  background: #B4D2EE;
+  color: #153A80;
+  padding: 0.3rem 0.8rem;
+  border-radius: 14px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pill {
+  display: inline-block;
+  color: #ffffff;
+  padding: 0.05rem 0.55rem;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+.pill-ie { background: #C83737; }
+.pill-sr { background: #8FB132; color: #1b1b1b; }
+.pill-egm { background: #008B8A; }
+
+.meta-table col { width: auto !important; }
+
+.meta-table table {
+  width: auto;
+  min-width: 55%;
+  margin-bottom: 1.5rem;
+}
+
+.meta-table thead {
+  display: none;
+}
+
+.meta-table td p {
+  margin: 0;
+}
+
+.meta-table td {
+  padding: 0.35rem 0.9rem;
+}
+
+.meta-table td:first-child {
+  font-weight: bold;
+  color: #153A80;
+  background: #eef4fb;
+  white-space: nowrap;
+}
+
+.demo-clip video {
+  max-width: 100%;
+  border: 1px solid #B4D2EE;
+  border-radius: 6px;
+}
+
+figure figcaption {
+  font-size: 0.9rem;
+}

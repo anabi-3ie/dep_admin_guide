@@ -1,0 +1,17 @@
+---
+title: "Chapters"
+description: "Step by step chapters for the admin panel."
+page-layout: full
+toc: false
+listing:
+  contents: "*.qmd"
+  type: table
+  sort: "title"
+  fields: [title, audience, last_reviewed]
+  field-display-names:
+    title: "Chapter"
+    audience: "Who this is for"
+    last_reviewed: "Reviewed"
+---
+
+Each chapter is one task or area of the panel. The table builds itself from the header of each chapter page.

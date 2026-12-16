@@ -1,0 +1,26 @@
+---
+title: "XX Chapter name"
+description: "One line summary."
+audience: "Workflow team"
+last_reviewed: 2026-01-01
+---
+
+{{< include /_shared/chapter_meta.qmd >}}
+
+## What this chapter covers
+
+One or two sentences.
+
+## Steps
+
+1. 
+
+## Where IE and SR differ
+
+::: {.panel-tabset}
+
+## IE
+
+## SR
+
+:::

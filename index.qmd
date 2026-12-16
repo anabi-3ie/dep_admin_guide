@@ -1,0 +1,39 @@
+---
+title: "DEP Admin Panel Guide"
+subtitle: "Working title. MVP build."
+toc: false
+---
+
+Button level steps for the {{< var panel >}}: how to find, edit, publish and organise records, and how to set up Evidence Gap Maps [EGM]{.pill .pill-egm} on top of DEP data.
+
+::: {.callout-note}
+## MVP content
+Pages in this build are demonstrations of the structure. The text and steps are placeholders to be replaced with the final content.
+:::
+
+## Where do you want to go?
+
+::: {.router-cards}
+
+::: {.router-card}
+### I work on the monthly workflow
+Who does what and when is in the workflow guide. Come here for the button level steps.
+
+[Open the workflow guide]({{< var workflow_guide_url >}})
+:::
+
+::: {.router-card}
+### I need a step by step chapter
+Dashboard, search, publishing, attribute lists and more.
+
+[Browse the chapters](chapters/index.qmd)
+:::
+
+::: {.router-card}
+### I am building an EGM
+Set up a project, custom fields, filters and layout, then publish the map.
+
+[Open the EGM setup guide](egm_setup/index.qmd)
+:::
+
+:::
